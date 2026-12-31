@@ -1,0 +1,6 @@
+{
+  "name": "The 12:00 Time Capsule",
+  "description": "A New Year 2027 keepsake featuring an interactive friendship constellation, Polaroid portraits, and animated appreciation letters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
