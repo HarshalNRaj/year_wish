@@ -361,14 +361,13 @@ export function EnvelopeStage({
         </div>
       </div>
 
-      {/* Subtle gentle notice when someone clicks before midnight */}
-      <div className="mt-6 flex min-h-[24px] items-center justify-center">
+      {/* Sleek frosted notice badge when clicked before midnight */}
+      <div className="mt-4 flex min-h-[38px] items-center justify-center">
         {lockMessage && (
           <p
             role="status"
-            className="animate-letter-rise inline-flex items-center gap-1.5 text-xs font-medium tracking-[0.03em] text-[#F2D3A4]"
+            className="animate-letter-rise inline-flex items-center gap-1.5 rounded-full border border-[#E5C890]/35 bg-[#0B1424]/88 px-4 py-1.5 text-[12.5px] font-medium tracking-[0.01em] text-[#F5EFE6] shadow-[0_12px_32px_rgba(0,0,0,0.55)] backdrop-blur-md"
           >
-            <Lock className="h-3 w-3" />
             <span>{lockMessage}</span>
           </p>
         )}

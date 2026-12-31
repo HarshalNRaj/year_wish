@@ -112,7 +112,7 @@ export default function App() {
     // Keep strictly locked until 12:00:00 AM tonight (Jan 1, 2027)
     if (Date.now() < TARGET_MIDNIGHT) {
       setShakeKey((k) => k + 1);
-      setLockMessage('Sealed until 12:00 AM tonight. Come back at midnight.');
+      setLockMessage('Patience ✨ Opens right at 12:00 AM on Jan 1, 2027');
       if (noticeTimerRef.current !== null) {
         window.clearTimeout(noticeTimerRef.current);
       }
